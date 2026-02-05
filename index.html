@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RainbowBlox — Create & Play</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon.png">
+<meta name="theme-color" content="#9b5cf6">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <div class="logo">🌈RBlox</div>
+      <div class="nav-actions">
+        <button id="signupBtn" class="btn btn-outline">Sign up</button>
+        <button id="loginBtn" class="btn btn-primary">Log in</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <h1 class="rainbow-title">rainbow blox</h1>
+    <p class="lead">
+      Welcome to the newest platform called <strong>RainbowBlox</strong> — build games, play games, host assets and connect with creators. Modern tools, community features and everything you need to bring worlds to life.
+    </p>
+
+    <div class="cta-row">
+      <button id="ctaCreate" class="btn btn-cta">Create an account</button>
+      <a href="404.html" class="btn btn-ghost">Explore games (demo)</a>
+    </div>
+
+    <section class="features">
+      <article class="card">
+        <h3>Build</h3>
+        <p>Create interactive worlds using our upcoming toolset and host your assets easily.</p>
+      </article>
+      <article class="card">
+        <h3>Play</h3>
+        <p>Discover community games and multiplayer experiences, from small prototypes to big worlds.</p>
+      </article>
+      <article class="card">
+        <h3>Connect</h3>
+        <p>Profiles, leaderboards and chat — all coming soon with account & Firestore integration.</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- Auth Modal (Login / Signup) -->
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button id="closeModal" class="modal-close" aria-label="Close">&times;</button>
+
+    <div class="auth-header" style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
+      <h2 id="modalTitle">Log in to RainbowBlox</h2>
+      <div style="display:flex; gap:8px;">
+        <button id="switchLogin" class="btn btn-small btn-outline" type="button">Log in</button>
+        <button id="switchSignup" class="btn btn-small" type="button">Sign up</button>
+      </div>
+    </div>
+
+    <div id="authContent" style="margin-top:12px;">
+      <!-- tutaj JS wklei dynamicznie formularz logowania lub rejestracji -->
+    </div>
+
+    <p class="muted" style="margin-top:12px;">This is a demo front-end — auth will work after backend integration (Firestore / Auth).</p>
+  </div>
+</div>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> RainbowBlox — Prototype</small>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
